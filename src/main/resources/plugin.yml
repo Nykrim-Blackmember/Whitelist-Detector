@@ -1,0 +1,15 @@
+name: WhitelistDetecter
+version: '1.0'
+main: de.blackmember.whitelistDetecter.WhitelistDetecter
+api-version: '1.21'
+authors: [ Blackmember ]
+
+commands:
+  whitelistdetector:
+    description: Aktiviert oder deaktiviert Whitelist Nachrichten
+    usage: /whitelistdetector <enable|disable>
+
+permissions:
+  Whitelist.getNotWhitelistedPlayers:
+    description: Permission für Whitelist Nachrichten
+    default: op

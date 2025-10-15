@@ -1,0 +1,10 @@
+database:
+  url: ""
+  user: ""
+  password: ""
+
+dashboard:
+  username: ""
+  password: ""
+
+notifications:
